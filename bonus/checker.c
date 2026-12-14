@@ -6,95 +6,25 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 17:51:06 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 21:02:01 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/14 21:18:26 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "get_next_line.h"
 
-char *extract_op(char *op)
-{
-	int len;
-	int i;
-	char *tmp;
-	char *extracted_op;
-
-	len = 0;
-	tmp = op;
-	while(*tmp && *tmp != '\n')
-	{
-		len++;
-		tmp++;
-	}
-	extracted_op = malloc (len + 1);
-	if (!extracted_op)
-		return (NULL);
-	extracted_op[len] = '\0';
-	i = 0;
-	while (*op && *op != '\n')
-		extracted_op[i++] = *op++;
-	free()
-	return (extracted_op);
-}
-
-int	which_op(t_stack *stack, char *op)
-{
-	if(!ft_strcmp(op, "pa"))
-		pa(stack);
-	else if (!ft_strcmp(op, "pb"))
-		pb(stack);
-	else if (!ft_strcmp(op, "sa"))
-		sa(stack);
-	else if (!ft_strcmp(op, "sb"))
-		sb(stack);
-	else if (!ft_strcmp(op, "ss"))
-		ss(stack);
-	else if (!ft_strcmp(op, "ra"))
-		ra(stack);
-	else if (!ft_strcmp(op, "rb"))
-		rb(stack);
-	else if (!ft_strcmp(op, "rr"))
-		rr(stack);
-	else if (!ft_strcmp(op, "rra"))
-		rra(stack);
-	else if (!ft_strcmp(op, "rrb"))
-		rrb(stack);
-	else if (!ft_strcmp(op, "rrr"))
-		rrr(stack);
-	else
-		return (0);
-	return (1);
-}
-
-void	OK_or_KO(t_stack *stack)
-{
-	if (!calculate_disorder(stack))
-		ft_printf(1,"OK");
-	else
-		ft_printf(1, "KO");
-}
-
-int	checker(t_stack *stack)
+static int	checker(t_stack *stack)
 {
 	char	*op;
-	char	*to_del;
 
-	op = malloc(1);
-	while(op)
+	while (1)
 	{
-		to_del = op;
 		op = get_next_line(0);
-		free(to_del);
-		if(op)
+		if (op)
+			op = extract_op(&op);
+		if (!which_op(stack, op))
 		{
-			to_del = op;
-			op = extract_op(op);
-			free(to_del);
-		}
-		if(!which_op(stack, op))
-		{
-			if(!op)
+			if (!op)
 				break ;
 			else
 			{
@@ -102,8 +32,9 @@ int	checker(t_stack *stack)
 				return (0);
 			}
 		}
+		free(op);
 	}
-	OK_or_KO(stack);
+	ok_or_ko(stack);
 	free(op);
 	return (1);
 }
@@ -172,7 +103,7 @@ int	main(int argc, char **argv)
 		free_stack(&stack);
 		return (0);
 	}
-	if(!checker(&stack))
+	if (!checker(&stack))
 	{
 		ft_printf(2, "Error\n");
 		free_stack(&stack);
@@ -181,4 +112,3 @@ int	main(int argc, char **argv)
 	free_stack(&stack);
 	return (0);
 }
-

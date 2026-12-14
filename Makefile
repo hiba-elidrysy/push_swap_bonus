@@ -22,7 +22,7 @@ SRC_BONUS = bench/calculate_disorder.c \
 			operations/push_ops.c operations/reverse_rotate_ops.c operations/rotate_ops.c operations/swap_ops.c \
 			parsing/build_total.c parsing/check_args.c parsing/extract_numbers.c parsing/freeing.c parsing/helpers.c parsing/split.c \
 			ft_printf/ft_printf.c ft_printf/ft_handle_format.c \
-			bonus/checker.c bonus/get_next_line.c bonus/get_next_line_utils.c
+			bonus/checker.c bonus/get_next_line.c bonus/get_next_line_utils.c bonus/checker_helpers.c
 
 HEADER = push_swap.h bonus/get_next_line.h
 
@@ -44,10 +44,10 @@ $(BONUS): $(OBJ_BONUS)
 	$(CC) $(CFLAGS) $(OBJ_BONUS) -o $@
 
 clean:
-	$(RM) $(OBJ)
+	$(RM) $(OBJ) $(OBJ_BONUS)
 
 fclean: clean
-	$(RM) $(NAME)
+	$(RM) $(NAME) $(BONUS)
 
 re: fclean all
 
