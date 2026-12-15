@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 23:30:34 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/12 23:31:27 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:29:29 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,6 +54,7 @@ int	extract_values(char **splited, int **num, int count)
 	{
 		if (!ft_atoi(splited[i], &(*num)[i]))
 		{
+			free_splited(splited);
 			free(*num);
 			return (0);
 		}

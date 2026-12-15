@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:39 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 19:59:09 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:43:04 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,8 @@ static int	load_stack(t_stack *stack, int argc, char **argv)
 	stack->algo = which_alog(stack->flags, stack->pos);
 	stack->stack_a = create_list(num, stack->count);
 	indexation(&stack->stack_a);
-	stack->disorder = calculate_disorder(stack);
+	if (stack->count > 1)
+		stack->disorder = calculate_disorder(stack);
 	if (stack->disorder == 0)
 	{
 		free(num);
@@ -87,9 +88,9 @@ int	main(int argc, char **argv)
 		return (0);
 	if (!load_stack(&stack, argc, argv))
 	{
-		ft_printf(2, "Error\n");
+		ft_printf(2, "Error");
 		free_stack(&stack);
-		return (0);
+		return (1);
 	}
 	if (stack.flags[4])
 		show_bench(&stack);
