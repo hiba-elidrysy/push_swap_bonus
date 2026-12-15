@@ -6,14 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 14:48:15 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 21:19:36 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:52:41 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef GET_NEXT_LINE_H
 # define GET_NEXT_LINE_H
 
-# include <stdio.h>
 # include <fcntl.h>
 # include <stdlib.h>
 # include <unistd.h>

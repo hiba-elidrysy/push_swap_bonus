@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 17:51:06 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:43:00 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:50:34 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -100,13 +100,13 @@ int	main(int argc, char **argv)
 		return (0);
 	if (!load_stack(&stack, argc, argv))
 	{
-		ft_printf(2, "Error");
+		ft_printf(2, "Error\n");
 		free_stack(&stack);
 		return (1);
 	}
 	if (!checker(&stack))
 	{
-		ft_printf(2, "Error");
+		ft_printf(2, "Error\n");
 		free_stack(&stack);
 		return (1);
 	}

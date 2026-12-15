@@ -6,14 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:42 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 21:20:22 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:52:34 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-# include <stdio.h>
 # include <stdlib.h>
 # include <stddef.h>
 # include <unistd.h>

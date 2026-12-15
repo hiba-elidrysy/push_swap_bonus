@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 21:18:00 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:02:29 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:50:49 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,7 @@ void	ok_or_ko(t_stack *stack)
 	if (stack->count > 1)
 		stack->disorder = calculate_disorder(stack);
 	if (!stack->disorder && !stack->stack_b)
-		ft_printf(1, "OK");
+		ft_printf(1, "OK\n");
 	else
-		ft_printf(1, "KO");
+		ft_printf(1, "KO\n");
 }

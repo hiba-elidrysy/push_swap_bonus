@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 19:18:14 by khafaouz          #+#    #+#             */
-/*   Updated: 2026/12/14 18:58:12 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/15 03:52:03 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,13 +70,13 @@ void	show_list(t_list *list)
 	t_list	*current;
 
 	current = list;
-	printf("top : ");
+	ft_printf(1, "top : ");
 	while (current != NULL)
 	{
-		printf("|%d| -> ", current->data);
+		ft_printf(1, "|%d| -> ", current->data);
 		current = current->next;
 	}
-	printf("NULL : bottom\n");
+	ft_printf(1, "NULL : bottom\n");
 }
 
 int	list_size(t_list *list)
