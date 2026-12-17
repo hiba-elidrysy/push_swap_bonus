@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:42 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/17 20:51:04 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 23:17:47 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define PUSH_SWAP_H
 
 # include <stdlib.h>
+# include <stdio.h>
 # include <stddef.h>
 # include <unistd.h>
 # include <limits.h>
