@@ -6,61 +6,35 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 21:18:00 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:50:49 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 02:11:18 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-char	*extract_op(char **op)
-{
-	int		len;
-	int		i;
-	char	*tmp;
-	char	*extracted_op;
-
-	len = 0;
-	tmp = *op;
-	while (*tmp && *tmp != '\n')
-	{
-		len++;
-		tmp++;
-	}
-	extracted_op = malloc (len + 1);
-	if (!extracted_op)
-		return (NULL);
-	extracted_op[len] = '\0';
-	i = 0;
-	tmp = *op;
-	while (*tmp && *tmp != '\n')
-		extracted_op[i++] = *tmp++;
-	free(*op);
-	return (extracted_op);
-}
-
 int	which_op(t_stack *stack, char *op)
 {
-	if (!ft_strcmp(op, "pa"))
+	if (!ft_strcmp(op, "pa\n"))
 		pa(stack);
-	else if (!ft_strcmp(op, "pb"))
+	else if (!ft_strcmp(op, "pb\n"))
 		pb(stack);
-	else if (!ft_strcmp(op, "sa"))
+	else if (!ft_strcmp(op, "sa\n"))
 		sa(stack);
-	else if (!ft_strcmp(op, "sb"))
+	else if (!ft_strcmp(op, "sb\n"))
 		sb(stack);
-	else if (!ft_strcmp(op, "ss"))
+	else if (!ft_strcmp(op, "ss\n"))
 		ss(stack);
-	else if (!ft_strcmp(op, "ra"))
+	else if (!ft_strcmp(op, "ra\n"))
 		ra(stack);
-	else if (!ft_strcmp(op, "rb"))
+	else if (!ft_strcmp(op, "rb\n"))
 		rb(stack);
-	else if (!ft_strcmp(op, "rr"))
+	else if (!ft_strcmp(op, "rr\n"))
 		rr(stack);
-	else if (!ft_strcmp(op, "rra"))
+	else if (!ft_strcmp(op, "rra\n"))
 		rra(stack);
-	else if (!ft_strcmp(op, "rrb"))
+	else if (!ft_strcmp(op, "rrb\n"))
 		rrb(stack);
-	else if (!ft_strcmp(op, "rrr"))
+	else if (!ft_strcmp(op, "rrr\n"))
 		rrr(stack);
 	else
 		return (0);

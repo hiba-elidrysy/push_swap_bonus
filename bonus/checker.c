@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 17:51:06 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:50:34 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 02:22:42 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,8 +20,6 @@ static int	checker(t_stack *stack)
 	while (1)
 	{
 		op = get_next_line(0);
-		if (op)
-			op = extract_op(&op);
 		if (!which_op(stack, op))
 		{
 			if (!op)

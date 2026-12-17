@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:42 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:52:34 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 02:24:53 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -159,7 +159,6 @@ void	choose_rotation_a(t_stack *stack, t_list *list, int min_pos);
 int		find_min_pos(t_list *stack, int min);
 int		find_max_pos(t_list *stack, int max);
 //bonus
-char	*extract_op(char **op);
 int		which_op(t_stack *stack, char *op);
 void	ok_or_ko(t_stack *stack);
 
