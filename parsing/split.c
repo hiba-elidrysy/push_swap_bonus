@@ -6,13 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 23:19:15 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/12 23:28:44 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:50:51 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	count_words(char *str)
+static int	count_words(char *str)
 {
 	int	count;
 
@@ -37,7 +37,7 @@ int	count_words(char *str)
 	return (count);
 }
 
-int	count_characters(char **str)
+static int	count_characters(char **str)
 {
 	int	count;
 
@@ -61,7 +61,7 @@ int	count_characters(char **str)
 	return (count);
 }
 
-char	*create_word(char **str)
+static char	*create_word(char **str)
 {
 	char	*word;
 	char	*tmp;
@@ -82,7 +82,7 @@ char	*create_word(char **str)
 	return (word);
 }
 
-int	add_words(char	**splited, char **str, int count)
+static int	add_words(char	**splited, char **str, int count)
 {
 	int	i;
 

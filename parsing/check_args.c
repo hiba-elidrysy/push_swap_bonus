@@ -6,13 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 23:12:20 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/12 23:33:55 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:49:15 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	check_arg(char *str)
+static int	check_arg(char *str)
 {
 	if (!*str || !str)
 		return (0);

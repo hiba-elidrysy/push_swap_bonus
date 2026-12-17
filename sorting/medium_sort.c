@@ -6,13 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 20:03:22 by khafaouz          #+#    #+#             */
-/*   Updated: 2026/12/14 17:20:32 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:52:40 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	total_chunks(t_stack *stack)
+static int	total_chunks(t_stack *stack)
 {
 	int	size;
 	int	chunks;
@@ -26,7 +26,7 @@ int	total_chunks(t_stack *stack)
 	return (chunks);
 }
 
-int	calculate_chunk_size(t_stack *stack)
+static int	calculate_chunk_size(t_stack *stack)
 {
 	int	chunks;
 	int	chunk_size;
@@ -40,7 +40,7 @@ int	calculate_chunk_size(t_stack *stack)
 	return (chunk_size);
 }
 
-void	sorting_chunks(t_stack *stack)
+static void	sorting_chunks(t_stack *stack)
 {
 	int	max_pos;
 	int	max;

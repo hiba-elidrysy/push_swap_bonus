@@ -6,13 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 23:11:20 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/12 23:48:35 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:49:51 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-char	*join_copy(int len, int *pos, int argc, char **argv)
+static char	*join_copy(int len, int *pos, int argc, char **argv)
 {
 	char	*total;
 	int		i;

@@ -6,20 +6,20 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 16:51:50 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 17:19:52 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:43:12 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-void	choose_rotation_a(t_stack *stack, t_list *list, int min_pos)
+void	choose_rotation_a(t_stack *stack, t_list *list, int pos)
 {
 	int	size;
 
 	size = list_size(list);
-	if (min_pos > size / 2)
+	if (pos > size / 2)
 	{
-		size = (size - min_pos);
+		size = (size - pos);
 		while (size > 0)
 		{
 			rra(stack);
@@ -28,22 +28,22 @@ void	choose_rotation_a(t_stack *stack, t_list *list, int min_pos)
 	}
 	else
 	{
-		while (min_pos > 0)
+		while (pos > 0)
 		{
 			ra(stack);
-			min_pos--;
+			pos--;
 		}
 	}
 }
 
-void	choose_rotation_b(t_stack *stack, t_list *list, int min_pos)
+void	choose_rotation_b(t_stack *stack, t_list *list, int pos)
 {
 	int	size;
 
 	size = list_size(list);
-	if (min_pos > size / 2)
+	if (pos > size / 2)
 	{
-		size = (size - min_pos);
+		size = (size - pos);
 		while (size > 0)
 		{
 			rrb(stack);
@@ -52,10 +52,10 @@ void	choose_rotation_b(t_stack *stack, t_list *list, int min_pos)
 	}
 	else
 	{
-		while (min_pos > 0)
+		while (pos > 0)
 		{
 			rb(stack);
-			min_pos--;
+			pos--;
 		}
 	}
 }

@@ -6,13 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 23:30:34 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:29:29 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:47:07 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	ft_atoi(char *str, int *value)
+static int	ft_atoi(char *str, int *value)
 {
 	long	nbr;
 	int		sign;
