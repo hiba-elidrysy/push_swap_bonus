@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 09:42:40 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/18 00:01:44 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/18 00:04:45 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,5 +61,4 @@ void	complex_sort(t_stack *stack)
 			pa(stack);
 		count--;
 	}
-	show_list(stack->stack_a);
 }
