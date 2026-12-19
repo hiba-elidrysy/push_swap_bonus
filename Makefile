@@ -24,7 +24,7 @@ SRC_BONUS = bench/calculate_disorder.c \
 			ft_printf/ft_printf.c ft_printf/ft_handle_format.c \
 			bonus/checker.c bonus/get_next_line.c bonus/get_next_line_utils.c bonus/checker_helpers.c
 
-HEADER = push_swap.h bonus/get_next_line.h
+HEADER = push_swap.h bonus/get_next_line.h ft_printf/ft_printf.h
 
 OBJ = $(SRC:.c=.o)
 
