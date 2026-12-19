@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 00:12:37 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/19 00:34:13 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 01:00:48 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,9 @@
 
 void	small_sort(t_stack *stack)
 {
-	if (stack->disorder == 1)
+	if (stack->count == 2)
+		sa(stack);
+	else if (stack->disorder == 1)
 	{
 		sa(stack);
 		rra(stack);
