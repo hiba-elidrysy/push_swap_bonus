@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 14:48:15 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/15 03:52:41 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:54:05 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ typedef struct s_line
 }	t_line;
 
 char	*get_next_line(int fd);
-void	ft_strjoinn(t_line *l, const char *s2, int end);
-int		ft_strlennn(const char *str);
+void	ft_strjoin_gnl(t_line *l, const char *s2, int end);
+int		ft_strlen_gnl(const char *str);
 
 #endif

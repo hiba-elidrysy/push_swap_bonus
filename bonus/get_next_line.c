@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 14:47:55 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 18:45:44 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:54:29 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static char	*ft_substr(const char *str)
 	int		len;
 	int		i;
 
-	len = ft_strlennn(str);
+	len = ft_strlen_gnl(str);
 	sub = malloc(len + 1);
 	if (!sub)
 		return (NULL);
@@ -64,7 +64,7 @@ static int	fill_line(int fd, char *str, char **rem, t_line *l)
 	n = i;
 	if (str[i] == '\n')
 		n++;
-	ft_strjoinn(l, str, n);
+	ft_strjoin_gnl(l, str, n);
 	if (!l->line)
 		return (-1);
 	if (!str[i])

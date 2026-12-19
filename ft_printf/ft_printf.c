@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 15:50:40 by khafaouz          #+#    #+#             */
-/*   Updated: 2026/12/14 00:17:15 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:55:08 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ int	ft_putchar_count(int fd, int c)
 }
 
 // str length
-int	ft_strlenn(char *s)
+int	ft_strlen_printf(char *s)
 {
 	int	i;
 
@@ -75,7 +75,7 @@ int	ft_putnbr_base(int fd, unsigned long long nbr, char *base)
 	int				base_len;
 
 	count = 0;
-	base_len = ft_strlenn(base);
+	base_len = ft_strlen_printf(base);
 	if (nbr >= (unsigned long long)base_len)
 		count += ft_putnbr_base(fd, nbr / base_len, base);
 	count += ft_putchar_count(fd, base[nbr % base_len]);

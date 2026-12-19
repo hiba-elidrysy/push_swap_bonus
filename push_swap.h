@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:42 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/17 23:17:47 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:38:19 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -113,8 +113,6 @@ void	free_splited(char **splited);
 void	free_stack(t_stack *stack);
 
 // showing the bench
-void	show_strategy(t_stack *stack);
-void	show_disorder(float disorder);
 void	show_bench(t_stack *stack);
 float	calculate_disorder(t_stack *stack);
 
@@ -144,6 +142,8 @@ void	medium_sort(t_stack *stack);;
 void	mode_adaptive(t_stack *stack);
 //complex
 void	complex_sort(t_stack *stack);
+//small sort
+void	small_sort(t_stack *stack);
 //sorting helpers
 void	indexation(t_list **list);
 void	choose_rotation_b(t_stack *stack, t_list *list, int pos);

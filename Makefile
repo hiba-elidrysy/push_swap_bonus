@@ -14,7 +14,7 @@ SRC = 	push_swap.c \
 		operations/push_ops.c operations/reverse_rotate_ops.c operations/rotate_ops.c operations/swap_ops.c \
 		parsing/build_total.c parsing/check_args.c parsing/extract_numbers.c parsing/flags.c parsing/freeing.c parsing/helpers.c parsing/split.c \
 		sorting/complex_sort.c sorting/indexation.c sorting/sorting.c \
-		sorting/simple_sort.c sorting/medium_sort.c sorting/adaptive.c sorting/sorting_helpers.c \
+		sorting/simple_sort.c sorting/medium_sort.c sorting/adaptive.c sorting/sorting_helpers.c sorting/small_sort.c \
 		ft_printf/ft_printf.c ft_printf/ft_handle_format.c
 
 SRC_BONUS = bench/calculate_disorder.c \

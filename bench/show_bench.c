@@ -6,27 +6,25 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 00:13:16 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 22:16:28 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:56:37 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-void	show_disorder(float disorder)
+static void	show_disorder(float disorder)
 {
 	int	nbr;
 
 	ft_printf(2, "[bench] disorder:  ");
 	nbr = (int)(disorder * 10000);
-	if (nbr / 100 < 10)
-		ft_printf(2, "0");
 	ft_printf(2, "%d.", nbr / 100);
 	if (nbr % 100 < 10)
 		ft_printf(2, "0");
 	ft_printf(2, "%d%%\n", nbr % 100);
 }
 
-void	show_strategy(t_stack *stack)
+static void	show_strategy(t_stack *stack)
 {
 	float	disorder;
 
@@ -50,7 +48,7 @@ void	show_strategy(t_stack *stack)
 		ft_printf(2, "Complex / O(n log n)\n");
 }
 
-int	count_total_ops(int *ops)
+static int	count_total_ops(int *ops)
 {
 	int	i;
 	int	total_ops;

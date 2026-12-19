@@ -6,13 +6,13 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 16:39:27 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/14 18:55:28 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:54:16 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
 
-int	ft_strlennn(const char *str)
+int	ft_strlen_gnl(const char *str)
 {
 	int	count;
 
@@ -46,7 +46,7 @@ static void	ft_copy_new(t_line *l, const char *s2, int end)
 	l->line[l->len] = '\0';
 }
 
-void	ft_strjoinn(t_line *l, const char *s2, int end)
+void	ft_strjoin_gnl(t_line *l, const char *s2, int end)
 {
 	char	*new;
 	int		cap;
