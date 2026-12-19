@@ -6,7 +6,7 @@
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:42 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/19 01:03:51 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 01:51:55 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 # include <unistd.h>
 # include <limits.h>
 # include "ft_printf/ft_printf.h"
-# include "bonus/get_next_line.h"
+# include "bonus/get_next_line_bonus.h"
 
 typedef struct s_list
 {

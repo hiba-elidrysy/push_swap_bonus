@@ -1,17 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   checker.c                                          :+:      :+:    :+:   */
+/*   checker_bonus.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 17:51:06 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/17 02:22:42 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/19 01:52:06 by hel-idry         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "get_next_line.h"
+#include "get_next_line_bonus.h"
 
 static int	checker(t_stack *stack)
 {

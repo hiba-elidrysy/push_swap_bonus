@@ -22,9 +22,9 @@ SRC_BONUS = bench/calculate_disorder.c \
 			operations/push_ops.c operations/reverse_rotate_ops.c operations/rotate_ops.c operations/swap_ops.c \
 			parsing/build_total.c parsing/check_args.c parsing/extract_numbers.c parsing/freeing.c parsing/helpers.c parsing/split.c \
 			ft_printf/ft_printf.c ft_printf/ft_handle_format.c \
-			bonus/checker.c bonus/get_next_line.c bonus/get_next_line_utils.c bonus/checker_helpers.c
+			bonus/checker_bonus.c bonus/get_next_line_bonus.c bonus/get_next_line_utils_bonus.c bonus/checker_helpers_bonus.c
 
-HEADER = push_swap.h bonus/get_next_line.h ft_printf/ft_printf.h
+HEADER = push_swap.h bonus/get_next_line_bonus.h ft_printf/ft_printf.h
 
 OBJ = $(SRC:.c=.o)
 
